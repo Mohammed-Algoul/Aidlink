@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - AidLink</title>
+  <meta name="description" content="تواصل مع فريق AidLink للإبلاغ عن رابط معطّل أو تقديم اقتراحات." />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="contacstyle.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">تجاوز إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <i class="fa-solid fa-hands-holding-heart"></i>
+        <span class="logo-text">AidLink</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html">روابط المساعدات</a>
+        <a class="active" href="contact.html">تواصل معنا</a>
+        <a href="submit.html">إرسال رابط</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container">
+    <section class="faq">
+      <h2><i class="fa-solid fa-circle-question"></i> أسئلة شائعة</h2>
+      <ul>
+        <li>هل بتنزلوا المساعدة بنفسكم؟ لا، إحنا فقط نوصلّك للمصدر الرسمي.</li>
+        <li>كيف بتتأكدوا من الروابط؟ عبر مراجعة المؤسسات الرسمية وتجارب الناس.</li>
+        <li>شو أعمل إذا رابط ما اشتغل؟ ابعتلنا من هذا النموذج أو <a href="submit.html">صفحة إرسال رابط</a>.</li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <h2><i class="fa-solid fa-envelope-open-text"></i> نموذج التواصل</h2>
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">الاسم الكامل</label>
+          <input type="text" id="name" placeholder="اكتب اسمك" required>
+        </div>
+        <div class="field">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" placeholder="example@email.com" required>
+        </div>
+        <div class="field">
+          <label for="type">نوع الرسالة</label>
+          <select id="type" required>
+            <option value="">اختر نوع الرسالة</option>
+            <option value="question">استفسار</option>
+            <option value="suggestion">اقتراح</option>
+            <option value="complaint">شكوى</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">نص الرسالة</label>
+          <textarea id="message" rows="6" placeholder="اكتب كلشي حابب توصله..." required></textarea>
+        </div>
+        <div class="actions">
+          <button id="submitbtn" class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane-top"></i> إرسال</button>
+          <button id="resetbtn" class="btn btn-ghost" type="reset">مسح</button>
+        </div>
+      </form>
+
+      <div class="table-wrap">
+        <table id="mytable" aria-label="الرسائل المستلمة">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>الاسم</th>
+              <th>البريد الإلكتروني</th>
+              <th>النوع</th>
+              <th>الرسالة</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 AidLink | محمد الغول</p>
+    </div>
+  </footer>
+
+  <script src="connect.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+:root {
+  --bg: #f7fafc;
+  --surface: #fff;
+  --text: #18212f;
+  --muted: #5a6b85;
+  --primary: #0ea5e9;
+  --accent: #22c55e;
+  --card-border: rgba(24,33,47,0.08);
+  --radius: 18px;
+  --shadow: 0 10px 25px rgba(2, 8, 23, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Tajawal', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a.btn {
+  text-decoration: none;
+}
+
+.container {
+  width: min(1000px, 100%);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.site-header {
+  background: linear-gradient(120deg, var(--primary), #0284c7);
+  color: #fff;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+
+.nav a {
+  color: #fff;
+  margin-inline: 8px;
+  text-decoration: none;
+  background: rgba(255,255,255,.08);
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,.18);
+}
+
+.nav a.active {
+  background: #fff;
+  color: #0b1324;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(20px, 3.5vw, 26px);
+}
+
+.form-card,
+.table-card {
+  background: var(--surface);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+  margin: 24px 0;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+input,
+select,
+textarea {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--card-border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  margin-top: 16px;    /* Adds space above the button */
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: rgba(24,33,47,.2);
+  color: var(--text);
+}
+
+.table-wrap {
+  overflow: auto;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  margin-bottom: 24px; /* Adds space below the table */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+thead th {
+  background: #e2f2fb;
+  text-align: start;
+  padding: 10px;
+}
+
+td,
+th {
+  border-bottom: 1px solid #edf2f7;
+  padding: 10px;
+}
+
+/* Responsive styles for mobile */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .brand {
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .nav {
+    width: 100%;
+  }
+
+  .nav a {
+    display: block;
+    width: 100%;
+    margin-inline: 0;
+    margin-bottom: 6px;
+    font-size: 1rem;
+    text-align: center;
+    padding: 10px 0;
+  }
+}

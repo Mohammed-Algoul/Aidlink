@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إرسال رابط مساعدة - AidLink</title>
+  <meta name="description" content="شارك رابط مساعدة موثوق ليصل للناس عبر منصة AidLink." />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="submitstyle.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">تجاوز إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <i class="fa-solid fa-hands-holding-heart"></i>
+        <span class="logo-text">AidLink</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html">روابط المساعدات</a>
+        <a href="contact.html">تواصل معنا</a>
+        <a class="active" href="submit.html">إرسال رابط</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container">
+    <section class="form-card">
+      <h2><i class="fa-solid fa-share-nodes"></i> نموذج إرسال رابط</h2>
+      <form id="submitForm" novalidate>
+        <div class="field"><label for="username">اسمك الكامل</label><input type="text" id="username" required></div>
+        <div class="field"><label for="phone">رقم الجوال</label><input type="tel" id="phone" placeholder="0599XXXXXX" pattern="^0[5-9][0-9]{7,}$" required></div>
+        <div class="field"><label for="organization">اسم المؤسسة</label><input type="text" id="organization" placeholder="الأونروا، التنمية..." required></div>
+        <div class="field"><label for="aidType">نوع المساعدة</label>
+          <select id="aidType" required>
+            <option value="">-- اختَر النوع --</option>
+            <option value="food">مساعدة غذائية</option>
+            <option value="medical">مساعدة طبية</option>
+            <option value="financial">دعم مالي</option>
+            <option value="shelter">سكن أو مأوى</option>
+            <option value="children">حفاظات / مستلزمات أطفال</option>
+            <option value="other">أخرى</option>
+          </select>
+        </div>
+        <div class="field"><label for="link">رابط المساعدة (URL)</label>
+          <input type="url" id="link" placeholder="https://..." required>
+        </div>
+        <div class="field"><label for="description">ملاحظات إضافية (اختياري)</label>
+          <textarea id="description" rows="4" placeholder="تفاصيل قد تساعد الآخرين"></textarea>
+        </div>
+        <div class="actions">
+          <button id="submitbtn" class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> إرسال الرابط</button>
+          <button class="btn btn-ghost" type="reset">مسح</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="table-card">
+      <h2><i class="fa-solid fa-table"></i> الروابط المرسلة</h2>
+      <div class="table-wrap">
+        <table id="mytable" aria-label="جدول الروابط المرسلة">
+          <thead><tr><th>#</th><th>الاسم</th><th>الجوال</th><th>المؤسسة</th><th>النوع</th><th>الرابط</th><th>ملاحظات</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <a class="btn btn-ghost" href="index.html"><i class="fa-solid fa-house"></i> العودة للصفحة الرئيسية</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 AidLink | محمد الغول</p>
+    </div>
+  </footer>
+
+  <script src="submit.js"></script>
+</body>
+</html>
